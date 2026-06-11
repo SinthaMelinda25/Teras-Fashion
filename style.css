@@ -1,0 +1,586 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fffaf7;
+}
+
+section {
+  scroll-margin-top: 150px;
+}
+
+
+
+header {
+  width: 100%;
+  padding: 20px 8%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: white;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo i {
+  font-size: 40px;
+  color: #b97957;
+}
+
+.logo h2 {
+  color: #6b3e2e;
+  font-size: 30px;
+}
+
+.logo p {
+  color: #9b7b6c;
+  font-size: 14px;
+}
+nav {
+  display: flex;
+  gap: 35px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #6b3e2e;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #d38a97;
+}
+
+
+
+.hero {
+  width: 90%;
+  margin: 50px auto;
+
+  background: #f6ece3;
+  border-radius: 30px;
+  padding: 60px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.label {
+  background: #efd8c9;
+  color: #9b6b55;
+
+  padding: 8px 18px;
+  border-radius: 30px;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  line-height: 1.2;
+  color: #5a3425;
+
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #6f5648;
+}
+
+.hero-image img {
+  width: 750px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+
+section h2 {
+  text-align: center;
+  font-size: 42px;
+  color: #6b3e2e;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+section h2::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+
+  background: #e89aa9;
+
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -12px;
+
+  border-radius: 20px;
+}
+
+
+
+.koleksi {
+  width: 90%;
+  margin: 90px auto;
+}
+
+.koleksi-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .koleksi-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* HP */
+@media (max-width: 500px) {
+  .koleksi-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  padding-bottom: 10px; /* tambahan biar isi tidak terlalu mepet */
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 24px;
+  color: #6b3e2e;
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* HARGA */
+.card p {
+  color: #d67d8d;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+}
+
+
+.card .deskripsi {
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+  margin: 8px 15px 15px;
+  font-weight: normal;
+  line-height: 1.4;
+}
+
+.cara-beli {
+  width: 90%;
+  margin: 100px auto;
+}
+
+.cara-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.cara-card {
+  background: #f6ece3;
+  padding: 35px;
+  border-radius: 25px;
+
+  text-align: center;
+
+  transition: 0.3s;
+}
+
+.cara-card:hover {
+  transform: translateY(-8px);
+}
+
+.cara-card i {
+  font-size: 45px;
+  color: #b97957;
+  margin-bottom: 20px;
+}
+
+.cara-card h3 {
+  font-size: 24px;
+  color: #6b3e2e;
+  margin-bottom: 15px;
+}
+
+.cara-card p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #6f5648;
+}
+
+
+
+.lokasi {
+  width: 90%;
+  margin: 100px auto;
+}
+
+.lokasi h2 {
+  text-align: center;
+  font-size: 42px;
+  color: #6b3e2e;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.lokasi h2::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+
+  background: #e89aa9;
+
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -12px;
+
+  border-radius: 20px;
+}
+
+.lokasi-box {
+  background: #f6ece3;
+
+  padding: 50px;
+
+  border-radius: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 40px;
+
+  flex-wrap: wrap;
+}
+.lokasi-text {
+  width: 500px;
+}
+
+.lokasi-text h3 {
+  font-size: 45px;
+  color: #6b3e2e;
+  margin-bottom: 25px;
+}
+
+.lokasi-text p {
+  font-size: 22px;
+  line-height: 2;
+  color: #6f5648;
+}
+
+.jam {
+  margin-top: 30px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #b97957;
+
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.jam i {
+  font-size: 24px;
+}
+
+.lokasi-box iframe {
+  width: 500px;
+  height: 350px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+
+@media (max-width: 992px) {
+  .lokasi-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .jam {
+    justify-content: center;
+  }
+
+  .lokasi-box iframe {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .lokasi h2 {
+    font-size: 35px;
+  }
+
+  .lokasi-text h3 {
+    font-size: 35px;
+  }
+
+  .lokasi-text p {
+    font-size: 18px;
+  }
+
+  .lokasi-box {
+    padding: 40px 25px;
+  }
+}
+
+
+
+.kontak {
+  width: 90%;
+  margin: 100px auto;
+
+  position: relative;
+}
+
+
+.kontak h2 {
+  text-align: center;
+  font-size: 42px;
+  color: #6b3e2e;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.kontak h2::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+
+  background: #e89aa9;
+
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -12px;
+
+  border-radius: 20px;
+}
+
+.kontak-desc {
+  text-align: center;
+
+  max-width: 650px;
+
+  margin: 40px auto 50px;
+
+  font-size: 18px;
+  line-height: 1.8;
+
+  color: #7a5848;
+}
+
+.kontak-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 40px;
+
+  flex-wrap: wrap;
+}
+
+.kontak-card {
+  background: #f6ece3;
+
+  width: 280px;
+
+  padding: 45px;
+
+  border-radius: 25px;
+
+  text-align: center;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.kontak-card:hover {
+  transform: translateY(-8px) scale(1.03);
+}
+
+.kontak-card i {
+  font-size: 50px;
+
+  color: #b97957;
+
+  margin-bottom: 20px;
+}
+
+/* JUDUL CARD */
+
+.kontak-card h3 {
+  font-size: 30px;
+
+  color: #6b3e2e;
+
+  margin-bottom: 12px;
+}
+
+/* TEXT */
+
+.kontak-card p {
+  font-size: 17px;
+
+  color: #6f5648;
+
+  line-height: 1.7;
+}
+
+/* NOTE */
+
+.kontak-note {
+  text-align: center;
+
+  margin-top: 40px;
+
+  color: #8a6a5a;
+
+  font-size: 16px;
+}
+
+
+
+@media (max-width: 768px) {
+  .kontak h2 {
+    font-size: 35px;
+  }
+
+  .kontak-desc {
+    font-size: 16px;
+  }
+}
+
+
+
+footer {
+  background: #b97957;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 25px;
+
+  margin-top: 80px;
+}
+
+
+
+@media (max-width: 768px) {
+  .kontak h2 {
+    font-size: 35px;
+  }
+}
+
+
+
+@media (max-width: 992px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 45px;
+  }
+
+  .hero-image img {
+    width: 100%;
+  }
+
+  .lokasi-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .jam {
+    justify-content: center;
+  }
+
+  .lokasi-box img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 40px 25px;
+  }
+
+  .hero-text h1 {
+    font-size: 38px;
+  }
+
+  section h2 {
+    font-size: 35px;
+  }
+}
